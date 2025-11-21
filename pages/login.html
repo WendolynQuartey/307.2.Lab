@@ -5,13 +5,19 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>LogIn</title>
    <link rel="icon" type="image/x-icon" href="../images/loginImage.png"/>
+   <link rel="stylesheet" href="../styles/styles.css" />
 </head>
 <body>
    <div class="card">
-      <img id="icon" src="../images/loginImage.png"/>
+      <img id="icon" src="../images/loginImage.png" alt="Log In Icon"/>
       <h1>Log In</h1>
-      <label placeholder="Enter Email Here"><input placeholder="Enter Email Here" type="email" id="userEmail"/></label>
-      <label><input type="email"/></label>
+      <input placeholder="Enter Email" type="email" id="userEmail" />
+      <br/>
+      <input placeholder="Enter Password" type="password" id="userPassword" name="pwd" minlength="8" />
+      <br />
+      <input type="submit" value="Login" />
+      <br />
+      <a href="./register.html"><p style="padding-bottom: 20px;">Create Account</p></a>
    </div>
 </body>
 </html>
